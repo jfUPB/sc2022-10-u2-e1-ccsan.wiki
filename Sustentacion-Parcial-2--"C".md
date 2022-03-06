@@ -15,6 +15,7 @@
 4. Comparamos una a una las posiciones para ver si son iguales
 5. Si alguna es igual revisamos si ya esta en el `arrOut`
 6. Aqui usamos la variable `repetido` si repetido es igual a 0 agregamos esa igualdad en una posicion de `arrOut` y si repetido es 1 no la agregamos
+7. Por ultimo al array `arrOut` le asignamos su tamaño con la variable `position`
 
 
 
